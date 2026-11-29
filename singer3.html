@@ -16,12 +16,63 @@
 
 <body>
 
-     <!-- 페이지 제목 -->
-    <h1>가수 3의 노래 소개</h1>
+    <!-- 전체 페이지의 콘텐츠를 감싸는 영역 -->
+    <main class="container">
 
-    <!-- 테스트용 설명 -->
-    <p>이 페이지에서는 가수 3의 대표곡 두 곡을 소개합니다.</p>
+        <!-- 가수 소개 영역 -->
+        <section class="artist-info">
 
+            <!-- 가수 프로필 이미지 -->
+            <img src="images/singers/singer3.jpg" alt="가수 3 프로필">
+
+            <!-- 가수 이름과 소개 -->
+            <div class="artist-description">
+                <h1>가수 이름</h1>
+                <p>가수에 대한 간단한 소개를 작성하는 영역입니다.</p>
+            </div>
+
+        </section>
+
+
+        <!-- 노래 소개 영역 -->
+        <section class="song-list">
+
+            <h2>대표곡 소개</h2>
+
+            <!-- 첫 번째 노래: 이미지 왼쪽, 설명 오른쪽 -->
+            <article class="song-item">
+
+                <img src="images/songs/singer3-song1.jpg" alt="첫 번째 노래 이미지">
+
+                <div class="song-description">
+                    <h3>첫 번째 노래 제목</h3>
+                    <p>첫 번째 노래에 대한 설명을 작성하는 영역입니다.</p>
+                </div>
+
+            </article>
+
+
+            <!-- 두 번째 노래: 설명 왼쪽, 이미지 오른쪽 -->
+            <article class="song-item">
+
+                <img src="images/songs/singer3-song2.jpg" alt="두 번째 노래 이미지">
+
+                <div class="song-description">
+                    <h3>두 번째 노래 제목</h3>
+                    <p>두 번째 노래에 대한 설명을 작성하는 영역입니다.</p>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- 메인 페이지로 돌아가는 링크 -->
+        <footer>
+            <a href="index.html">가수 목록으로 돌아가기</a>
+        </footer>
+
+    </main>
 
 </body>
 </html>
