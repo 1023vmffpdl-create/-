@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>park playlist</title>
+
+  <style>
+    :root {
+      --bg: #f7f5f1;
+      --ink: #20201f;
+      --muted: #77736d;
+      --accent: #ef7892;
+      --line: #dedad3;
+      --card: #fffefa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Arial, sans-serif;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 48px));
+      margin: auto;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+      letter-spacing: .12em;
+      color: var(--muted);
+    }
+
+    .logo-small {
+      color: var(--ink);
+      font-weight: bold;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 76px 0 88px;
+    }
+
+    .eyebrow {
+      text-align: center;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: .28em;
+    }
+
+    h1 {
+      margin: 0;
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: clamp(54px, 10vw, 112px);
+      font-weight: 500;
+      letter-spacing: -.075em;
+    }
+
+    .subtitle {
+      margin: 22px 0 64px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .artist-heading {
+      margin-bottom: 18px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: .2em;
+      font-weight: bold;
+    }
+
+    .artists {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .artist-card {
+      min-height: 190px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      transition: .25s;
+    }
+
+    .artist-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent);
+      background: #fff8f8;
+    }
+
+    .number {
+      color: var(--accent);
+      font-size: 11px;
+    }
+
+    .artist-name {
+      font-family: Georgia, serif;
+      font-size: 32px;
+    }
+
+    .card-bottom {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .arrow {
+      color: var(--accent);
+      font-size: 18px;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 0 28px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: .12em;
+    }
+
+    @media (max-width: 700px) {
+      .artists {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .artist-card {
+        min-height: 160px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <header>
+      <span class="logo-small">P / P</span>
+      <span>Music · Mood · Playlist</span>
+    </header>
+
+    <main>
+      <p class="eyebrow">YOUR DAILY MUSIC ARCHIVE</p>
+
+      <h1>park playlist</h1>
+
+      <p class="subtitle">
+        오늘의 기분에 어울리는 노래를 찾아보세요.
+      </p>
+
+      <div class="artist-heading">
+        CHOOSE YOUR ARTIST
+      </div>
+
+      <nav class="artists">
+
+        <a class="artist-card" href="jennie.html">
+          <span class="number">01 / ARTIST</span>
+          <span class="artist-name">JENNIE</span>
+          <span class="card-bottom">
+            <span>제니</span>
+            <span class="arrow">↗</span>
+          </span>
+        </a>
+
+        <a class="artist-card" href="rose.html">
+          <span class="number">02 / ARTIST</span>
+          <span class="artist-name">ROSÉ</span>
+          <span class="card-bottom">
+            <span>로제</span>
+            <span class="arrow">↗</span>
+          </span>
+        </a>
+
+        <a class="artist-card" href="jisoo.html">
+          <span class="number">03 / ARTIST</span>
+          <span class="artist-name">JISOO</span>
+          <span class="card-bottom">
+            <span>지수</span>
+            <span class="arrow">↗</span>
+          </span>
+        </a>
+
+        <a class="artist-card" href="lisa.html">
+          <span class="number">04 / ARTIST</span>
+          <span class="artist-name">LISA</span>
+          <span class="card-bottom">
+            <span>리사</span>
+            <span class="arrow">↗</span>
+          </span>
+        </a>
+
+      </nav>
+    </main>
+
+    <footer>
+      <span>© 2026 PARK PLAYLIST</span>
+      <span>MADE FOR MUSIC LOVERS</span>
+    </footer>
+
+  </div>
+</body>
+</html>
