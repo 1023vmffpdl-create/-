@@ -267,3 +267,7 @@ footer a:hover {
         font-size: 18px;
     }
 }
+.song-description a {
+    text-decoration: none;
+    color: inherit;
+}
